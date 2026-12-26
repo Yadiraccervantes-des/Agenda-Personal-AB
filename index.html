@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1e293b" />
+  <title>Mi Agenda Semanal</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+</head>
+<body>
+  <header class="header">
+    <h1>Mi Agenda Semanal</h1>
+    <p id="resumen-progreso">0 de 0 completados hoy</p>
+  </header>
+
+  <nav class="dias-nav" id="dias-nav">
+    <!-- Los botones de Lun a Dom se generan con JS -->
+  </nav>
+
+  <main class="container">
+    <form id="form-actividad" class="card form-card">
+      <input type="text" id="input-titulo" placeholder="¿Qué actividad tienes?" required />
+      <div class="row">
+        <input type="time" id="input-hora" required />
+        <select id="input-categoria">
+          <option value="estudio">Estudio</option>
+          <option value="diseno">Diseño / Proyecto</option>
+          <option value="salud">Salud / Entrenamiento</option>
+          <option value="personal">Personal</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-primary">Agregar bloque</button>
+    </form>
+
+    <section id="lista-actividades" class="lista">
+      <!-- Aquí aparecen tus actividades del día -->
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
